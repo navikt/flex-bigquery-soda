@@ -486,14 +486,14 @@ tqdm = ["tqdm (>=4.23.4,<5.0.0)"]
 
 [[package]]
 name = "google-cloud-bigquery-storage"
-version = "2.43.0"
+version = "2.44.0"
 description = "Google Cloud Bigquery Storage API client library"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "google_cloud_bigquery_storage-2.43.0-py3-none-any.whl", hash = "sha256:52de3dafcd12cf793e4b93a3f06e84a95d24faa1add6833d043d98867f2a0d30"},
-    {file = "google_cloud_bigquery_storage-2.43.0.tar.gz", hash = "sha256:6220ec388a49a8475c1aa63e3778e1be7b9dfdeebe591951f1cc56c791d13efd"},
+    {file = "google_cloud_bigquery_storage-2.44.0-py3-none-any.whl", hash = "sha256:f67e5dd47650054117b3557e7cb5bc1fdf3aa0cf59cef9d9ba36de952c5b8f16"},
+    {file = "google_cloud_bigquery_storage-2.44.0.tar.gz", hash = "sha256:2ef3b22e4fecd367ad6d0dc5c2167a676e6913b78c932fb5259a211e0a35a42b"},
 ]
 
 [package.dependencies]
@@ -505,7 +505,7 @@ protobuf = ">=6.33.5,<8.0.0"
 
 [package.extras]
 fastavro = ["fastavro (>=1.1.0,<2.0.0)"]
-pandas = ["pandas (>=1.1.3,<3.0.0)", "pandas-gbq (>=0.35.1,<2.0.0)", "pyarrow (>=3.0.0)"]
+pandas = ["pandas (>=1.1.3,<4.0.0)", "pandas-gbq (>=0.35.1,<2.0.0)", "pyarrow (>=3.0.0)"]
 pyarrow = ["pyarrow (>=3.0.0)"]
 
 [[package]]
