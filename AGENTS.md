@@ -59,10 +59,10 @@ only in `local/` do not trigger a deploy.
 - The data source name is `flex`. Each contract must set
   `dataset: flex/<gcp-project-id>/<bq-dataset>/<table>`.
 - Do not rename the ConfigMap `soda-checks-v4` back to `soda-checks`. The old
-  name mounts old Soda v3 files on deploy.
+  name mounts old Soda V3 files on deploy.
 - An error about a missing `dataset` (for example in
-  `arkivering_oppgave_datastream.yaml`) means that the runner reads an old v3
-  file. The v4 contract for that table is `public_oppgavestyring.yaml`.
+  `arkivering_oppgave_datastream.yaml`) means that the runner reads an old V3
+  file. The V4 contract for that table is `public_oppgavestyring.yaml`.
 
 ## Related repositories
 
