@@ -35,6 +35,14 @@ Testene kan deretter kjøres med:
 make run-soda-checks
 ```
 
+## Datastream staleness
+
+BigQuery-tabellene som Datastream oppretter har `max_staleness` på 6 timer. En sjekk mot en streamet tabell, eller mot et view som leser fra en, kan se data som er opptil 6 timer gamle. Det begrenser terskler og tidsvinduer:
+
+- En freshness-terskel må ta høyde for 6 timer staleness.
+- Et tidsvindu i et view i `soda_dataset` ser bare endringer frem til for 6 timer siden. Vinduene settes i [flex-bigquery-terraform](https://github.com/navikt/flex-bigquery-terraform).
+- Ved endring av en terskel eller et vindu må sjekken fortsatt oppdage feilen uten å gi falske alarmer.
+
 ## Aksjoner
 
 Hvis noen av sjekkene som verifiser at det er streamet data til BigQuery feiler kan status på Datastreams sjekkes med:

@@ -49,6 +49,18 @@ results and does not send Slack alerts.
 deploys two jobs: one that runs once and one that runs on a schedule. Changes
 only in `local/` do not trigger a deploy.
 
+## Datastream staleness
+
+The streamed BigQuery tables have `max_staleness` of 6 hours. A check on a
+streamed table or on a view that reads one can see data that is up to 6 hours
+old. This limits the thresholds and the time windows:
+
+- A freshness threshold must include 6 hours staleness.
+- A time window in a view in `soda_dataset` sees only the changes until 6
+  hours ago. `flex-bigquery-terraform` sets the windows.
+- When you change a threshold or a window, make sure that the check still
+  detects the error and gives no false alerts.
+
 ## Rules
 
 - The local contracts must mirror the production contracts. This includes
