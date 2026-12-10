@@ -2,7 +2,7 @@ dataset: flex/flex-prod-af40/spinnsyn_datastream/public_vedtak_v2
 columns: []
 checks:
   - freshness:
-      name: "Det er ikke streamet data fra spinnsyn-backend til til BigQuery siste 24 timer."
+      name: "Det finnes data i spinnsyn-backend som ikke er streamet til BigQuery."
       column: opprettet
       threshold:
         unit: hour

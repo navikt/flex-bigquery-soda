@@ -2,7 +2,7 @@ dataset: flex/flex-prod-af40/flexjar_datastream/public_feedback
 columns: []
 checks:
   - freshness:
-      name: "Det er ikke streamet data fra flexjar-backend til til BigQuery siste 24 timer."
+      name: "Det finnes data i flexjar-backend som ikke er streamet til BigQuery."
       column: opprettet
       threshold:
         unit: hour
