@@ -1,6 +1,6 @@
 gcp:
   project_id: flex-prod-af40
 cron:
-  schedule: '00 4 * * *'
+  schedule: '00 14 * * 1-5'
 slack:
   channel: "#spøkelser"
