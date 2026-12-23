@@ -1,0 +1,7 @@
+dataset: flex/flex-prod-af40/soda_dataset/flex_sykmeldinger_backend_outbox_gamle_sendte_ikke_slettet
+columns: []
+checks:
+  - row_count:
+      name: "Det finnes sendte rader eldre enn 33 dager i flex-sykmeldinger-backend.outbox. Sjekk at OutboxOppryddingJob kjører."
+      threshold:
+        must_be: 0
